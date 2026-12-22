@@ -2,5 +2,5 @@
 code
 -----
 
-def greet(name=""):
-    return f"Привет, {name or 'гость'}!"
+- def greet(name=""):
+- return f"Привет, {name or 'гость'}!"
